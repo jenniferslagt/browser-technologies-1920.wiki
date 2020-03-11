@@ -5,6 +5,11 @@ For this assignment we had to "break the web". I have chosen this features:
 I used my [OBA application](https://jenniferslagt.github.io/project-1-1920/index.html) for this assignment. In this app I offer young pupils to search for sources (based on the OBA API). I made a kind of card game to make it more inviting for them. So every card is a source (or a book).
 
 ## 1. Disable the colors of an application and adjust it to colour blindness.
+I found out that you can add color filters (based on your type of color blindness) on your pc. You'll do this by clicking on the panel "System Preferences" > "Accessibility" > "Display". Here you can change to color by adding a filter:
+
+
+You can also go to "display preferences" to add other color filters:
+
 
 
 ## 2. Disable the images of an application.
