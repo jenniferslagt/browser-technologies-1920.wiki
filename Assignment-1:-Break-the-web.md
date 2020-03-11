@@ -2,7 +2,7 @@ For this assignment we had to "break the web". I have chosen this features:
 1. Disable the colors of an application and adjust it to colour blindness.
 2. Disable the images of an application.
 
-I used my [OBA application](https://jenniferslagt.github.io/project-1-1920/index.html) for this assignment. In this app I offer young pupils to search for sources (based on the OBA API).
+I used my [OBA application](https://jenniferslagt.github.io/project-1-1920/index.html) for this assignment. In this app I offer young pupils to search for sources (based on the OBA API). I made a kind of card game to make it more inviting for them. So every card is a source (or a book).
 
 ## 1. Disable the colors of an application and adjust it to colour blindness.
 
@@ -23,4 +23,16 @@ Home:
 
 Results:
 ![Schermafbeelding 2020-03-11 om 11 26 00](https://user-images.githubusercontent.com/45489420/76407181-3b04dd80-638b-11ea-9245-7e018e9b777a.png)
+
+### The impact of disabling images.
+Unfortunately, the impact of this is very big. The home page looks very empty. This triggers the first impression of the application: it doesn't look very inviting. The "character" of this page is actually ruined.
+<br> 
+The results page also looks very empty. You can't see the meaning of every "card". The is question is now: "What is behind the cards?". You'll have to discover all of this. 
+<br>
+
+### How can web developers defend themselves against this?
+
+### An website with no images at all
+
+
 
