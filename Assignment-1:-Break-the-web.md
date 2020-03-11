@@ -15,3 +15,7 @@ Home:
 
 Results:
 ![Schermafbeelding 2020-03-11 om 11 20 31](https://user-images.githubusercontent.com/45489420/76406703-7a7efa00-638a-11ea-8235-dc11cb59649f.png)
+
+**Well, this is what happens when I disable the images via the Web Developer plugin:**
+
+
