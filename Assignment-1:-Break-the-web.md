@@ -31,10 +31,18 @@ The results page also looks very empty. You can't see the meaning of every "card
 <br>
 
 ### How can web developers defend themselves against this?
+You can't do anything to prevent this. But you can do this things:
+* Describe the images so the page doesn't get empty when the images are disabled. (For example by using `alt`)
+* Don't make the resolution / sizes of the image too big. This can affect the size of the file. If the size of the file is too big, it can take more time to load the images.
 
-### An website with no images at all
+### Websites with no images at all
 I found a website which is about audio. But I think this is mainly made for blind people.. There is just one little image on the left side of the page. But this website is not about graphics, it's about audio. It's a website where you can play games by only using audio:
+![Schermafbeelding 2020-03-11 om 11 48 05](https://user-images.githubusercontent.com/45489420/76409303-794fcc00-638e-11ea-8786-0029ce00bbdb.png)
+
+On this website, there are no images at all! This is made for webdevelopers. The main goal of this site is to beautify your JavaScript code:
+![Schermafbeelding 2020-03-11 om 11 49 52](https://user-images.githubusercontent.com/45489420/76409307-7b198f80-638e-11ea-86d4-7fec7aca0911.png)
 
 
-
-
+## Sources
+[AudioGames](https://www.audiogames.net/search-games/)
+[Online JavaScript Beautifier](https://beautifier.io/)
