@@ -33,6 +33,8 @@ The results page also looks very empty. You can't see the meaning of every "card
 ### How can web developers defend themselves against this?
 
 ### An website with no images at all
+I found a website which is about audio. But I think this is mainly made for blind people.. There is just one little image on the left side of the page. But this website is not about graphics, it's about audio. It's a website where you can play games by only using audio:
+
 
 
 
