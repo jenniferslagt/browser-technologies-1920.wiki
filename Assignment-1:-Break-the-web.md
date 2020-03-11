@@ -7,7 +7,10 @@ I used my [OBA application](https://jenniferslagt.github.io/project-1-1920/index
 ## 1. Disable the colors of an application and adjust it to colour blindness.
 
 ### Types of color blindness
-
+When someone is color blind, it's not that the whole colors are fading, but most of the time some colors can't be seperated. So there are different types of color blindness. For example:
+* Red-Green Color Blindness
+* Blue-Yellow Color Blindness
+* Total Color Blindness 
 
 ### Devices and color blindness
 I found out that you can add color filters (based on your type of color blindness) on your pc. You'll do this by clicking on the panel "System Preferences" > "Accessibility" > "Display". Here you can change to color by adding a filter:
@@ -18,11 +21,14 @@ You can also go to "display preferences" to add other color filters:
 You can also add a night shift.
 
 ## Developers / designers and color blindness
-I think designers and developers are both a little bit responsible for dealing with color blindness. For example, designer can choose which colors they use. I think it's important to focus on the contrast between the color so that they're easy to seperate.
+I think designers and developers are both a little bit responsible for dealing with color blindness. For example, designer can choose which colors they use. I think it's important to focus on the contrast between the color so that they're easy to seperate. You can also take a look at the order of elements in your website. It has to be a logical order.
 
 ## Cases and color blindness
 There is also an application which offers you a test about color blindness. For example, EnChroma is a popular one: 
 ![Schermafbeelding 2020-03-11 om 13 26 28](https://user-images.githubusercontent.com/45489420/76416763-fb92bd00-639b-11ea-94a9-0c17a372bb89.png)
+
+Another example is Trello. On trello you can create a board to optimize things. Within the board you can add cards with labels. You can give this labels a default color, but Trello also added a color blind friendly mode.
+![Creating labels](https://wearecolorblind.com/wp-content/uploads/2018/08/Kapture-2018-11-07-at-20.43.08.gif)
 
 
 ## 2. Disable the images of an application.
@@ -67,3 +73,5 @@ On this website, there are no images at all! This is made for webdevelopers. The
 [Online JavaScript Beautifier](https://beautifier.io/)<br>
 [macOs Manual guide](https://support.apple.com/nl-be/guide/mac-help/mchlba06b669/mac)<br>
 [EnChroma Color Blind Test](https://enchroma.com/pages/color-blindness-test?format2=number#test)<br>
+[All the different kind color blindness](https://coopervision.com/blog/all-different-kinds-color-blindness)<br>
+[Trello Colorblind friendly mode](https://wearecolorblind.com/examples/trello-colorblind-friendly-mode/)
