@@ -15,8 +15,14 @@ I found out that you can add color filters (based on your type of color blindnes
 
 You can also go to "display preferences" to add other color filters:
 ![Schermafbeelding 2020-03-11 om 13 13 39](https://user-images.githubusercontent.com/45489420/76415827-398ee180-639a-11ea-9601-a03764e49086.png)
+You can also add a night shift.
 
-## Developers and color blindness
+## Developers / designers and color blindness
+I think designers and developers are both a little bit responsible for dealing with color blindness.
+
+## Cases and color blindness
+There is also an application which offers you a test about color blindness. For example, EnChroma is a popular one: 
+
 
 
 ## 2. Disable the images of an application.
@@ -59,4 +65,5 @@ On this website, there are no images at all! This is made for webdevelopers. The
 [My OBA APP](https://jenniferslagt.github.io/project-1-1920/index.html#main)<br>
 [AudioGames](https://www.audiogames.net/search-games/) <br>
 [Online JavaScript Beautifier](https://beautifier.io/)<br>
-[macOs Manual guide](https://support.apple.com/nl-be/guide/mac-help/mchlba06b669/mac)
+[macOs Manual guide](https://support.apple.com/nl-be/guide/mac-help/mchlba06b669/mac)<br>
+[EnChroma Color Blind Test](https://enchroma.com/pages/color-blindness-test?format2=number#test)<br>
