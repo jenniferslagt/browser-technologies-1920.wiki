@@ -18,11 +18,11 @@ You can also go to "display preferences" to add other color filters:
 You can also add a night shift.
 
 ## Developers / designers and color blindness
-I think designers and developers are both a little bit responsible for dealing with color blindness.
+I think designers and developers are both a little bit responsible for dealing with color blindness. For example, designer can choose which colors they use. I think it's important to focus on the contrast between the color so that they're easy to seperate.
 
 ## Cases and color blindness
 There is also an application which offers you a test about color blindness. For example, EnChroma is a popular one: 
-
+![Schermafbeelding 2020-03-11 om 13 26 28](https://user-images.githubusercontent.com/45489420/76416763-fb92bd00-639b-11ea-94a9-0c17a372bb89.png)
 
 
 ## 2. Disable the images of an application.
