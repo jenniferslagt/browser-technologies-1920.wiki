@@ -6,10 +6,10 @@ I used my [OBA application](https://jenniferslagt.github.io/project-1-1920/index
 
 ## 1. Disable the colors of an application and adjust it to colour blindness.
 I found out that you can add color filters (based on your type of color blindness) on your pc. You'll do this by clicking on the panel "System Preferences" > "Accessibility" > "Display". Here you can change to color by adding a filter:
-
+![Schermafbeelding 2020-03-11 om 13 04 47](https://user-images.githubusercontent.com/45489420/76415616-cb4a1f00-6399-11ea-932c-61af5e8d709b.png)
 
 You can also go to "display preferences" to add other color filters:
-
+![Schermafbeelding 2020-03-11 om 13 05 04](https://user-images.githubusercontent.com/45489420/76415619-cd13e280-6399-11ea-841d-dad8e5ca4d9e.png)
 
 
 ## 2. Disable the images of an application.
