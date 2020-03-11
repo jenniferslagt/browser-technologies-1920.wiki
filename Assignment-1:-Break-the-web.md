@@ -21,8 +21,7 @@ You can also go to "display preferences" to add other color filters:
 You can also add a night shift.
 <br>
 There are also browsers which takes into account that some people have color blindness. For example, Google Chromes offers some plugins that add a filter based on your type of color blindness: 
-
-
+![Schermafbeelding 2020-03-11 om 13 58 21](https://user-images.githubusercontent.com/45489420/76419382-837ac600-63a0-11ea-863f-6eaa6ab5edb5.png)
 
 ## Developers / designers and color blindness
 I think designers and developers are both a little bit responsible for dealing with color blindness. For example, designer can choose which colors they use. I think it's important to focus on the contrast between the color so that they're easy to seperate. You can also take a look at the order of elements in your website. It has to be a logical order.
