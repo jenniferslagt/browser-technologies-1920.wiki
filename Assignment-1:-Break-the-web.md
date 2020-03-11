@@ -19,6 +19,10 @@ I found out that you can add color filters (based on your type of color blindnes
 You can also go to "display preferences" to add other color filters:
 ![Schermafbeelding 2020-03-11 om 13 13 39](https://user-images.githubusercontent.com/45489420/76415827-398ee180-639a-11ea-9601-a03764e49086.png)
 You can also add a night shift.
+<br>
+There are also browsers which takes into account that some people have color blindness. For example, Google Chromes offers some plugins that add a filter based on your type of color blindness: 
+
+
 
 ## Developers / designers and color blindness
 I think designers and developers are both a little bit responsible for dealing with color blindness. For example, designer can choose which colors they use. I think it's important to focus on the contrast between the color so that they're easy to seperate. You can also take a look at the order of elements in your website. It has to be a logical order.
@@ -27,9 +31,10 @@ I think designers and developers are both a little bit responsible for dealing w
 There is also an application which offers you a test about color blindness. For example, EnChroma is a popular one: 
 ![Schermafbeelding 2020-03-11 om 13 26 28](https://user-images.githubusercontent.com/45489420/76416763-fb92bd00-639b-11ea-94a9-0c17a372bb89.png)
 
-Another example is Trello. On trello you can create a board to optimize things. Within the board you can add cards with labels. You can give this labels a default color, but Trello also added a color blind friendly mode.
+Another example is Trello. On trello you can create a board to optimize things. Within the board you can add cards with labels. You can give this labels a default color, but Trello also added a color blind friendly mode.<br>
 ![Creating labels](https://wearecolorblind.com/wp-content/uploads/2018/08/Kapture-2018-11-07-at-20.43.08.gif)
-
+<br> 
+Beside colors, you can also add textures to make it easier to seperate the labels.
 
 ## 2. Disable the images of an application.
 To disable the images I used a plugin of Google Chrome. It's called "Web Developer". By using this plugin I can disable the images of a website. This are the pages with images: 
