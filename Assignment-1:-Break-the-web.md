@@ -5,12 +5,18 @@ For this assignment we had to "break the web". I have chosen this features:
 I used my [OBA application](https://jenniferslagt.github.io/project-1-1920/index.html) for this assignment. In this app I offer young pupils to search for sources (based on the OBA API). I made a kind of card game to make it more inviting for them. So every card is a source (or a book).
 
 ## 1. Disable the colors of an application and adjust it to colour blindness.
+
+### Types of color blindness
+
+
+### Devices and color blindness
 I found out that you can add color filters (based on your type of color blindness) on your pc. You'll do this by clicking on the panel "System Preferences" > "Accessibility" > "Display". Here you can change to color by adding a filter:
 ![Schermafbeelding 2020-03-11 om 13 04 47](https://user-images.githubusercontent.com/45489420/76415616-cb4a1f00-6399-11ea-932c-61af5e8d709b.png)
 
 You can also go to "display preferences" to add other color filters:
 ![Schermafbeelding 2020-03-11 om 13 13 39](https://user-images.githubusercontent.com/45489420/76415827-398ee180-639a-11ea-9601-a03764e49086.png)
 
+## Developers and color blindness
 
 
 ## 2. Disable the images of an application.
@@ -50,6 +56,7 @@ On this website, there are no images at all! This is made for webdevelopers. The
 
 
 ## Sources
-[My OBA APP](https://jenniferslagt.github.io/project-1-1920/index.html#main)
+[My OBA APP](https://jenniferslagt.github.io/project-1-1920/index.html#main)<br>
 [AudioGames](https://www.audiogames.net/search-games/) <br>
-[Online JavaScript Beautifier](https://beautifier.io/)
+[Online JavaScript Beautifier](https://beautifier.io/)<br>
+[macOs Manual guide](https://support.apple.com/nl-be/guide/mac-help/mchlba06b669/mac)
