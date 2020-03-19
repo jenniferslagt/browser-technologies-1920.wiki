@@ -23,6 +23,6 @@ At this layer I am going to make my app 'delightful':
 
 ## Sources
 * [HTML: The Inaccessible Parts](https://daverupert.com/2020/02/html-the-inaccessible-parts/)
-* [https://24ways.org/2017/accessibility-through-semantic-html/](https://24ways.org/2017/accessibility-through-semantic-html/)
+* [Accessibility Through Semantic HTML](https://24ways.org/2017/accessibility-through-semantic-html/)
 * [The Role of Enhancement in Web Design](https://www.nngroup.com/articles/enhancement/)
 * [A Theory of User Delight: Why Usability Is the Foundation for Delightful Experiences](https://www.nngroup.com/articles/theory-user-delight/)
