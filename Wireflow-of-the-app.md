@@ -4,4 +4,5 @@ The core function of my app is to make a grocery list and to share this with oth
 <br>
 I made an wireflow to show the first design (and interaction) of the app:
 <br>
+
 ![wireflow_BT](https://user-images.githubusercontent.com/45489420/77059054-9d3a8f80-69d6-11ea-908b-5f2647d1c104.png)
