@@ -1,4 +1,3 @@
-# How am I going to build in 3 layers?
 To make a progressive web app, I am going to focus on this 3 layers:
 
 ## 1. The functional, reliable layer
